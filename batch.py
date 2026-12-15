@@ -23,6 +23,3 @@ for car in cars:
     print(f"{car['name']:<6}{dep_total * 100:>7.1f}%{value:>13,.0f}")
 
 
-git init
-git add .
-git commit -m "第一课：环境搭建与残值计算器"
